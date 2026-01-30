@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment (CRITICAL)
+venv/
+.env/
+
+# Streamlit
+.streamlit/secrets.toml
